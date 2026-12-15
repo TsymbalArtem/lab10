@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Лабораторна: дерево каталогів, файли, копіювання, перевірка email, пошук 404
 set -euo pipefail
+
 cd "$(dirname "$0")"
 source ./config.env
 
